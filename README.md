@@ -9,7 +9,7 @@
 
 1. Clone this repository:
 
-   git clone https://github.com/N1MOX12/NIMO11.git
+   git clone https://github.com/N1MOX12/NIMO11-WIFISPAM.git
 
 2. Enter the directory:
 
