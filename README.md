@@ -18,9 +18,13 @@
 
    chmod +x install.sh
 
-4. Run the installer:
+4. Run the install:
 
    ./install.sh
+
+5. Run the script:
+
+   sudo bash NIMOx12.sh
 
 ## Disclaimer
 
