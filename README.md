@@ -12,7 +12,7 @@
 
 2. Enter the directory:
 
-   cd NIMO11
+ cd NIMO11-WIFISPAM
 
 3. Make the installer executable:
 
